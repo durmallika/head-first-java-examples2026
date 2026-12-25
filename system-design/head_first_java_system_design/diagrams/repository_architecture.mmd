@@ -1,0 +1,13 @@
+flowchart TD
+    DEV[Developer / Learner] --> IDE[IntelliJ IDEA or Java IDE]
+    IDE --> GR[Gradle project]
+    GR --> SRC[src/main/java]
+    SRC --> CH[Chapter packages ch1 to ch18]
+    SRC --> A[appA: BeatBox client/server]
+    SRC --> B[appB: Java language/API examples]
+    GR --> DEP[Declared dependencies]
+    GR --> BUILD[Compile and test tasks]
+    BUILD --> JVM[Java runtime]
+    CH --> JVM
+    A --> JVM
+    B --> JVM

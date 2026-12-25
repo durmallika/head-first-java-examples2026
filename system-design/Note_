@@ -1,0 +1,79 @@
+System Design Architecture – Head First Java (2026)
+Project: head-first-java-examples2026
+Reference: Head First Java, 3rd Edition
+Language: Java
+Build Tool: Gradle
+IDE: IntelliJ IDEA
+Architecture: Modular Java Learning Repository
+
+I inspected the project file: including its Gradle configuration, README files, and Java source packages.
+
+One important distinction: this is not one standalone business application.
+It is a collection of Java learning examples and exercises organized by chapter, with some independent application examples.
+
+The system design will therefore document the overall repository architecture, its learning modules, and the architecture of its more advanced examples.
+1. High-level architecture
+Head First Java – Project Architecture
+Developer / Java Learner
+Writes, runs and tests Java examples
+IntelliJ IDEA / Java Development Environment
+Code editing, execution and debugging
+Gradle Build System
+Dependencies
+JUnit, annotations
+Build & Test
+Compile and test
+
+
+Java Source Modules
+Java Fundamentals
+
+OOP & Inheritance
+
+Collections & Generics
+
+Lambdas & Streams
+
+Exception Handling
+
+GUI & Swing
+
+File I/O & Serialization
+
+Networking & Threads
+
+Concurrency
+
+
+
+Java Runtime Environment
+Executes individual Java programs and application examples
+
+2. Architecture package created
+
+head_first_java_system_design
+Complete system design documentation and diagrams
+
+Included files
+- SYSTEM_DESIGN.md
+- README.md
+- repository_architecture.mmd
+- beatbox_client_server.mmd
+- chat_client_server.mmd
+- concurrency_execution.mmd
+
+
+3. What the architecture covers
+Area	                                Design
+Java fundamentals	                  Chapters 1–6
+OOP	                                  Chapters 7–10
+Collections and streams	              Chapters 11–12
+Exception handling	                  Chapter 13
+GUI and Swing           	          Chapters 14–15
+File I/O and serialization	          Chapter 16
+Networking and threads      	      Chapter 17
+Concurrency	                          Chapter 18
+Build management	                  Gradle
+
+Important: The document distinguishes existing Java examples from proposed architectural improvements.
+ It does not incorrectly describe the learning repository as one production application.

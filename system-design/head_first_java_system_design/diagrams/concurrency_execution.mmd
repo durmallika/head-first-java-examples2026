@@ -1,0 +1,9 @@
+flowchart TD
+    MAIN[Main thread] --> TASKS[Independent tasks]
+    TASKS --> T1[Worker thread 1]
+    TASKS --> T2[Worker thread 2]
+    TASKS --> TN[Worker thread N]
+    T1 --> SHARED[Shared state, where applicable]
+    T2 --> SHARED
+    TN --> SHARED
+    SHARED --> SYNC[Coordination and thread-safety concepts]

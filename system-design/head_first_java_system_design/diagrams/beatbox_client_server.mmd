@@ -1,0 +1,11 @@
+flowchart TD
+    U1[BeatBox Client A: Swing UI] -->|TCP socket port 4242| S[MusicServer]
+    U2[BeatBox Client B: Swing UI] -->|TCP socket port 4242| S
+    UN[BeatBox Client N: Swing UI] -->|TCP socket port 4242| S
+    U1 --> MIDI1[Java MIDI Sequencer]
+    U2 --> MIDI2[Java MIDI Sequencer]
+    S --> H[Client Handler tasks]
+    H --> R[Relay message and beat-sequence objects]
+    R --> U1
+    R --> U2
+    R --> UN
