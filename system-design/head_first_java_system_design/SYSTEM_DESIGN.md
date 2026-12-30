@@ -1,5 +1,5 @@
 # System Design Document — Head First Java 2026
-
+   
 ## 1. Project Overview
 
 **Repository:** `head-first-java-examples2026-main`  

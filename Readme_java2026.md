@@ -1,5 +1,8 @@
 # Head-First-Java-3rd-Edition-project2026
-Head First Java 3rd Edition – Project2026 GitHub repository.  It is designed as a Java learning and practice repository where we can organize chapter exercises, coding examples, notes, and projects as you work through the book.
+   [this readme.md document is created by me, the author of this is Durmallika Thapa.]
+
+Head First Java 3rd Edition – Project2026 GitHub repository. 
+It is designed as a Java learning and practice repository where we can organize chapter exercises, coding examples, notes, and projects as you work through the book.
 
 
 
