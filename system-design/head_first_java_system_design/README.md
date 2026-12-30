@@ -1,9 +1,11 @@
 # Head First Java 2026 — System Design Package
 
-This package documents the uploaded `head-first-java-examples2026-main` repository.
+This package documents the `head-first-java-examples2026-main` repository.
 
 ## Important architecture classification
-This repository is a Java learning/example collection, not one production application or one deployable service. Its chapter packages contain independent programs and exercises. The diagrams therefore describe the repository as a learning workspace and separately describe selected runnable examples.
+This repository is a Java learning/example collection, not one production application or one deployable service. 
+Its chapter packages contain independent programs and exercises. 
+The diagrams therefore describe the repository as a learning workspace and separately describe selected runnable examples.
 
 ## Files
 - `SYSTEM_DESIGN.md` — repository architecture, module map, build/test view, selected application designs, limitations, and interview summary.

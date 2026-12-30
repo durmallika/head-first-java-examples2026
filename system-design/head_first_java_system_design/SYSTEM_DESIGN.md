@@ -69,7 +69,8 @@ flowchart TD
 | `appA` | BeatBox Swing client and socket-based music server |
 | `appB` | Additional language/API examples such as records, validation, maps and parallel streams |
 
-This table is a topic-level guide based on package names and visible source files; it does not imply that every chapter package is a separately deployable module.
+This table is a topic-level guide based on package names and visible source files; 
+it does not imply that every chapter package is a separately deployable module.
 
 ## 5. Build and Execution Architecture
 
@@ -80,7 +81,9 @@ The supplied `build.gradle`:
 - Declares JUnit Jupiter API `5.8.2` for tests and JUnit Jupiter Engine `5.8.2` at test runtime.
 - Configures tests to use JUnit Platform.
 
-The supplied Gradle configuration does not declare a Java toolchain version. The companion `Readme_java2026.md` recommends Java 17 or a compatible JDK. Confirm the installed JDK and Gradle compatibility in the local environment.
+The supplied Gradle configuration does not declare a Java toolchain version. 
+The companion `Readme_java2026.md` recommends Java 17 or a compatible JDK. 
+Confirm the installed JDK and Gradle compatibility in the local environment.
 
 Typical commands from the repository root:
 
@@ -92,7 +95,9 @@ Typical commands from the repository root:
 
 On Windows, use `gradlew.bat` instead of `./gradlew`.
 
-Many examples are independent Java classes with their own `main` methods. Run the intended class from IntelliJ IDEA or invoke it with the appropriate classpath after compilation. Not every class is intended to be run as one application.
+Many examples are independent Java classes with their own `main` methods. 
+Run the intended class from IntelliJ IDEA or invoke it with the appropriate classpath after compilation.
+Not every class is intended to be run as one application.
 
 ## 6. Selected Application Architecture: appA BeatBox
 
@@ -126,7 +131,9 @@ flowchart TD
 6. The server relays received message and beat-sequence objects to connected clients.
 7. Clients can display incoming messages/patterns and use MIDI playback functionality.
 
-**Implementation observations:** The inspected source uses Java sockets, object input/output streams, a cached thread pool, Swing, and Java MIDI. The server code is an educational example rather than a hardened production server. Production use would require authentication, input validation, safe serialization design, connection lifecycle management, synchronized client-list access, and robust error handling.
+**Implementation observations:** The inspected source uses Java sockets, object input/output streams, a cached thread pool, Swing, and Java MIDI. 
+The server code is an educational example rather than a hardened production server. 
+Production use would require authentication, input validation, safe serialization design, connection lifecycle management, synchronized client-list access, and robust error handling.
 
 ## 7. Selected Application Architecture: ch17 Simple Chat
 
@@ -142,11 +149,13 @@ flowchart LR
     S --> R[Server-side connection handling / message relay]
 ```
 
-The client source uses a Swing interface, a `SocketChannel`, UTF-8 readers/writers, and an executor for its incoming-message reader. The exact server behavior should be read from `SimpleChatServer.java` when modifying or extending the example.
+The client source uses a Swing interface, a `SocketChannel`, UTF-8 readers/writers, and an executor for its incoming-message reader. 
+The exact server behavior should be read from `SimpleChatServer.java` when modifying or extending the example.
 
 ## 8. File I/O and Serialization
 
-The `ch16` package includes examples with file reading/writing and object serialization. These are independent demonstrations of Java persistence APIs, not evidence of a shared application database.
+The `ch16` package includes examples with file reading/writing and object serialization. 
+These are independent demonstrations of Java persistence APIs, not evidence of a shared application database.
 
 Conceptual flow:
 
@@ -251,7 +260,12 @@ This would be a proposed refactor, not the current Gradle structure.
 
 ## 15. Interview / Portfolio Explanation
 
-“This repository is a chapter-based Java learning project based on Head First Java, 3rd Edition. It uses Gradle to build and manage dependencies, with Java examples organized into packages by chapter and topic. The examples cover core Java, object-oriented programming, collections, streams, exceptions, Swing, file I/O, serialization, networking, and concurrency. Some packages contain standalone applications, including a socket-based BeatBox client/server and chat examples. It is not one production system and does not have a shared backend or database. The architecture is therefore best described as a modular educational code repository with independent executable examples.”
+“This repository is a chapter-based Java learning project based on Head First Java, 3rd Edition. 
+It uses Gradle to build and manage dependencies, with Java examples organized into packages by chapter and topic.
+The examples cover core Java, object-oriented programming, collections, streams, exceptions, Swing, file I/O, serialization, networking, and concurrency. 
+Some packages contain standalone applications, including a socket-based BeatBox client/server and chat examples.
+It is not one production system and does not have a shared backend or database. 
+The architecture is therefore best described as a modular educational code repository with independent executable examples.”
 
 ## 16. Source Basis
 
@@ -263,4 +277,5 @@ This document is based on the following files- (ZIP):
 - Java package/file layout under `src/main/java`
 - Selected source files in `appA` and `ch17`
 
-Where behavior is not established by the inspected configuration or source excerpts, it is described as a general design interpretation or a proposed future improvement.
+Where behavior is not established by the inspected configuration or source excerpts, 
+it is described as a general design interpretation or a proposed future improvement.
